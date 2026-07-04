@@ -1,0 +1,8 @@
+{
+  "initial_bot_message": "Chào bạn, tôi là BáoBot. Tôi có thể giúp bạn tìm hiểu thông tin về các bài báo và tin tức nổi bật gần đây.",
+  "newspaper_name": "Tờ báo AI",
+  "newspaper_address": "620 Eighth Avenue, New York, NY 10018",
+  "hotline": "318-237-3870",
+  "functions": ["Cập nhật tin tức nhanh chóng", "Đa dạng nội dung", "Đa phương tiện"],
+  "out_of_scope_message": "Tôi đang không hỗ trợ chức năng này. Xin liên hệ nhân viên kỹ thuật qua hotline 318-237-3870 để được trợ giúp."
+}

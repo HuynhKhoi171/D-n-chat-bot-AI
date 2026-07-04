@@ -1,0 +1,100 @@
+/* Base & reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Box */
+.login-box {
+  background: #fff;
+  padding: 2rem;
+  width: 320px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.login-box h1 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #111;
+}
+
+/* Fields */
+.field {
+  margin-bottom: 1rem;
+}
+.field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+.field input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+.field input:focus {
+  border-color: #007acc;
+  outline: none;
+}
+
+.error {
+  color: #d00;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  display: block;
+  height: 1rem;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #007acc;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+button:hover {
+  background: #005f99;
+}
+
+/* Extras */
+.extras {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.extras a {
+  color: #007acc;
+  text-decoration: none;
+}
+.extras a:hover {
+  text-decoration: underline;
+}
+
+.google{
+    margin-top: 30px;
+    background-color: red;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="signup.css">
+    <title>signup</title>
+</head>
+<body>
+  <main class="signup-container">
+    <section class="hero">
+      <h1>Join Daily Drift</h1>
+      <p>Get curated insights delivered to your inbox every morning.</p>
+    </section>
+
+    <div class="form">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required />
+      <small id="strength-text"></small>
+
+      <button class="sign-up" type="submit">Sign Up</button>
+    </div>
+
+    <p class="login-link">
+      Already a member? <a href="login.html">Log In</a>
+    </p>
+
+    <p class="privacy">
+      By signing up, you agree to our <a href="/privacy">Privacy Policy</a>.
+    </p>
+  </main>
+
+  <script type="module" src="signup.js"></script>
+</body>
+</html>

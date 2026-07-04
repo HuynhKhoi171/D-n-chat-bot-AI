@@ -1,0 +1,101 @@
+:root {
+  --bg: #f7f5ec;
+  --accent: #2d3e50;
+  --highlight: #d5aa6d;
+  --text: #333333;
+
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.masthead {
+  background-color: var(--accent);
+  color: white;
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.masthead h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+
+.masthead .tagline {
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.intro h2,
+.highlights h2 {
+  color: var(--accent);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  max-width: 700px;
+  font-size: 1rem;
+}
+
+.highlights ul {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.highlights ul li {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: -2.0rem;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--highlight);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #b3874d;
+}
+
+.footer {
+  background-color: var(--accent);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.footer nav a {
+  color: white;
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+.footer nav a:hover {
+  text-decoration: underline;
+}
+
